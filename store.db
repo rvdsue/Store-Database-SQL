@@ -1,0 +1,39 @@
+--Miss Moonie's dessert shop
+--1. Dubai Chocolate, 5.00 USD (1)
+--2. Mango candy, 3.00 USD (3)
+--3. Raspberry cheesecake, 1.99 USD (6)
+--4. Mochi, 4.00 USD (2)
+--5. Tiramisu, 5.00 USD (4)
+--6. Blueberry cheesecake, 1.99 USD (5)
+--7. Dalgona coffee cake, 5.00 USD (4)
+--8. Apple pie, 4.00 USD (6)
+--9. Croissant, 2.00 USD (3)
+--10.Red velvet cake, 1.99 USD (2)
+--11.Creme brulee, 3.00 USD (5)
+--12.Chocolate chip cookies, 1.99 USD (2)
+--13.Orange cake, 2.00 USD (3)
+--14.Mint chocolate chip cake, 1.99 USD (4)
+--15.Coconut macarons, 2.00 USD (3)
+
+CREATE TABLE desserts(dessert_id INTEGER PRIMARY KEY, name TEXT, quantity_pcs INTEGER, minutes_prep INTEGER, price_USD NUMERIC);
+
+INSERT INTO desserts VALUES (1,'Dubai Chocolate',1, 30,5.00);
+INSERT INTO desserts VALUES (2,'Mango candy', 3,20,3.00);
+INSERT INTO desserts VALUES (3,'Raspberry cheesecake',6,40,1.99);
+INSERT INTO desserts VALUES (4,'Mochi',2,45,4.00);
+INSERT INTO desserts VALUES (5,'Tiramisu',4,50,5.00);
+INSERT INTO desserts VALUES (6,'Blueberry cheesecake',5,40,1.99);
+INSERT INTO desserts VALUES (7,'Dalgona coffee cake',4,55,5.00);
+INSERT INTO desserts VALUES (8,'Apple pie',6,40,4.00);
+INSERT INTO desserts VALUES (9,'Croissant',3,58,2.00);
+INSERT INTO desserts VALUES (10,'Red velvet cake',2,32,1.99);
+INSERT INTO desserts VALUES (11,'Creme brulee',5,50,3.00);
+INSERT INTO desserts VALUES (12,'Chocolate chip cookies',2,30,1.99);
+INSERT INTO desserts VALUES (13,'Orange cake',3,40,2.00);
+INSERT INTO desserts VALUES (14,'Mint chocolate chip cake',4,40,1.99);
+INSERT INTO desserts VALUES (15,'Coconut macarons',3,45,2.00);
+SELECT * FROM desserts;
+SELECT * FROM desserts ORDER BY price_USD;
+SELECT SUM(minutes_prep) FROM desserts;
+SELECT SUM(quantity_pcs) FROM desserts;
+SELECT name,price_USD FROM desserts ORDER BY price_USD;
